@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "sku": "SKU001",
+        "status": "active",
+        "name": "Green Hat",
+        "price": 10,
+        "description": "This green hat is great for wearing on your head.",
+        "stock": 50,
+        "category": "Men's Hats",
+        "created_at": "2025-01-01",
+        "updated_at": "2025-01-10"
+    },
+    {
+        "id": 3,
+        "sku": "SKU003",
+        "status": "disabled",
+        "name": "Red Tent",
+        "price": 200,
+        "description": "A tent to keep you safe from the elements",
+        "stock": 20,
+        "category": "Camping",
+        "created_at": "2025-03-01",
+        "updated_at": "2025-03-10"
+    },
+    {
+        "id": 4,
+        "sku": "SKU004",
+        "status": "active",
+        "name": "Black Shoes",
+        "price": 50,
+        "description": "These black shoes are perfect for any occasion.",
+        "stock": 100,
+        "category": "Footwear",
+        "created_at": "2025-04-01",
+        "updated_at": "2025-04-10"
+    }
+]
